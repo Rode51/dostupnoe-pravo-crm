@@ -16,3 +16,6 @@ docs/problems/
 # Playwright MCP (локальные снапшоты/скриншоты при ручной проверке)
 .playwright-mcp/
 *.png
+
+.vercel
+.env*
