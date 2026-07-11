@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f3f1ea;
+  --foreground: #1b1f1d;
+  --accent-seal: #dc2626;
+  --accent-brass: #d97706;
+  --accent-moss: #16a34a;
+  --line: #d8d3c6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1b1f1d;
+    --foreground: #f3f1ea;
+    --line: #33372f;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display), Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
